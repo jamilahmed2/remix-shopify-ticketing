@@ -1,0 +1,49 @@
+├── app/
+│   ├── routes/
+│   │   ├── _index/
+│   │   │   ├── route.tsx (1.9 KB)
+│   │   │   └── styles.module.css (0.9 KB)
+│   │   ├── auth.login/
+│   │   │   ├── error.server.tsx (0.5 KB)
+│   │   │   └── route.tsx (1.9 KB)
+│   │   ├── app._index.tsx (11.2 KB)
+│   │   ├── app.additional.tsx (2.3 KB)
+│   │   ├── app.ticket.$id.edit.tsx (5.1 KB)
+│   │   ├── app.ticket.$id.tsx (4.3 KB)
+│   │   ├── app.ticket.create.tsx (0.2 KB)
+│   │   ├── app.ticketmanagement.tsx (6.7 KB)
+│   │   ├── app.todos.tsx (8.3 KB)
+│   │   ├── app.tsx (1.5 KB)
+│   │   ├── auth.$.tsx (0.2 KB)
+│   │   ├── webhooks.app.scopes_update.tsx (0.7 KB)
+│   │   └── webhooks.app.uninstalled.tsx (0.6 KB)
+│   ├── db.server.ts (0.3 KB)
+│   ├── entry.server.tsx (1.7 KB)
+│   ├── globals.d.ts (0.0 KB)
+│   ├── root.tsx (0.6 KB)
+│   ├── routes.ts (0.1 KB)
+│   └── shopify.server.ts (1.2 KB)
+├── extensions/
+├── prisma/
+│   ├── migrations/
+│   │   ├── 20240530213853_create_session_table/
+│   │   │   └── migration.sql (0.5 KB)
+│   │   ├── 20251201072221_add_todos/
+│   │   │   └── migration.sql (0.2 KB)
+│   │   ├── 20251201094925_create_tickets/
+│   │   │   └── migration.sql (0.3 KB)
+│   │   └── migration_lock.toml (0.1 KB)
+│   ├── dev.sqlite (32.0 KB)
+│   └── schema.prisma (1.4 KB)
+├── public/
+│   └── favicon.ico (16.6 KB)
+├── CHANGELOG.md (4.0 KB)
+├── Dockerfile (0.4 KB)
+├── env.d.ts (0.1 KB)
+├── package-lock.json (584.3 KB)
+├── package.json (2.2 KB)
+├── README.md (19.5 KB)
+├── shopify.app.toml (0.7 KB)
+├── shopify.web.toml (0.2 KB)
+├── tsconfig.json (0.5 KB)
+└── vite.config.ts (2.0 KB)
